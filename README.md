@@ -1,3 +1,3 @@
-# Oussama Rabii — personal portfolio
+# Oussama Rabii — portfolio V2
 
-Bilingual static professional portfolio. Enable GitHub Pages from Settings → Pages → Deploy from a branch → main → / (root). Verify the website and submit sitemap.xml in Google Search Console. Ranking and indexing are not guaranteed. No confidential internship documents or private contact details are included.
+Bilingual static portfolio, searchable projects, category filters, accessible image galleries, theme toggle and private Google Drive report links. Original reports are not in this public repository. Project images extracted from academic reports and CV. Missing images are labeled; no results invented.
