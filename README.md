@@ -12,3 +12,6 @@ Four additional bilingual simulations on the existing lab URLs: log-log S–N cu
 
 ## V7
 Seven additional bilingual preliminary engineering calculators: shaft von Mises sizing, L10 bearing life, Darcy–Weisbach losses, reservoir NPSHa, double-acting cylinder, limit-dimension fits and material-specific properties. 25 numerical/invalid-input tests executed. Explicit limits, no invented ISO tolerance values, local calculation. Existing lab URLs and sitemaps unchanged.
+
+## V8
+Eight reactive SVG schematics (cylinder, beam, shaft, NPSH, pipe, bearings, limit fits, material specimen) and sliders for the existing S–N curve. Numeric fields remain the canonical inputs; sliders synchronize through the existing V5–V7 calculation handlers. Cylinder direction is a visual-only toggle. 55 geometry, range and rendering checks executed; browser end-to-end testing still required. Existing modules and sitemap URLs retained.
