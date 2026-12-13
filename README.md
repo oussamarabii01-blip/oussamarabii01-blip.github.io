@@ -27,3 +27,6 @@ Bilingual virtual laboratory with five educational models, SVG animation (paused
 
 ## V10
 Bilingual Engineering Academy: six original AI-assisted illustrated lessons, worked exercises, fictional industrial cases, eighteen questions with explanatory feedback and session progress. Links to existing projects and labs. No official course claim or private source reproduction. 36 sitemap URLs. Existing modules preserved. Added automated quiz and browser assertions.
+
+## V10.1
+Removed graded quizzes and score tracking at the owner's request; replaced with six additional open engineering problems and worked solutions, twelve total per language. Existing illustrations, lessons and cases remain. Updated automated tests accordingly.
