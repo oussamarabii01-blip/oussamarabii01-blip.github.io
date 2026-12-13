@@ -9,3 +9,6 @@ Seven bilingual educational calculators: reliability, OEE, axial stress, simply 
 
 ## V6
 Four additional bilingual simulations on the existing lab URLs: log-log S–N curve, simply supported point-load shear/moment diagrams, exact piecewise lumped thermal heating/cooling, and editable educational FMEA with severity-occurrence matrix. 22 numerical and invalid-input checks executed before commit. No external requests or storage for simulation entries. Existing seven calculators and sitemaps unchanged.
+
+## V7
+Seven additional bilingual preliminary engineering calculators: shaft von Mises sizing, L10 bearing life, Darcy–Weisbach losses, reservoir NPSHa, double-acting cylinder, limit-dimension fits and material-specific properties. 25 numerical/invalid-input tests executed. Explicit limits, no invented ISO tolerance values, local calculation. Existing lab URLs and sitemaps unchanged.
