@@ -21,3 +21,6 @@ Eight initial SVG drawings rendered directly in each lab HTML page, with client-
 
 ## V8.2 stability patch
 Corrected cylinder rod depiction, zero-flow pipe arrows, shaft SVG path syntax, constrained sliders, keyboard step, reset direction and submit redraw. Re-rendered initial diagrams. Run `node tests/audit.cjs` from the repository root for repeatable source, model and internal-link checks. Browser and deployment validation remain separate.
+
+## V9
+Bilingual virtual laboratory with five educational models, SVG animation (paused on load), synchronized controls and local CSV export of each V9 module's inputs and results. Added two sitemap URLs (34 total). 26 numerical and invalid-input checks executed on the V9 models; extended automated source and browser checks. Prior 18 modules retained.
