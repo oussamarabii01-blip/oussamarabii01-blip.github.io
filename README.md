@@ -33,3 +33,6 @@ Removed graded quizzes and score tracking at the owner's request; replaced with 
 
 ## V10.2 — Professional portfolio focus
 Converted the previous Academy page into a personal engineering approach showcase. Removed all exercises, quizzes, grading and training framing. Retained six technical domains, diagrams, links to actual projects and demonstrators. Kept existing /academy/ URLs and sitemap to avoid breaking links. Updated regression tests. V11 design studio is not included in this revision.
+
+## V11 — Engineering Design Studio
+Four generic parametric solid models (block, cylinder, tube, stepped shaft), Canvas 3D projection, rotation and zoom, analytic area/volume/mass, ASCII STL export in millimetres. Meshes are closed and consistently wound; 64 segments per circular ring. These are website demonstrators, not original CATIA project files or certified parts. Links to actual project pages, no training exercises. 38 sitemap URLs. 29 preliminary geometry checks; extended regression and browser tests.
