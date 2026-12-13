@@ -18,3 +18,6 @@ Eight reactive SVG schematics (cylinder, beam, shaft, NPSH, pipe, bearings, limi
 
 ## V8.1 visual discovery hotfix
 Eight initial SVG drawings rendered directly in each lab HTML page, with client-side updates retained. Eight illustrated shortcuts on each homepage and a Diagrams navigation link. Versioned visual assets to reduce stale-cache problems. This is a targeted display fix, not the full stability audit remediation.
+
+## V8.2 stability patch
+Corrected cylinder rod depiction, zero-flow pipe arrows, shaft SVG path syntax, constrained sliders, keyboard step, reset direction and submit redraw. Re-rendered initial diagrams. Run `node tests/audit.cjs` from the repository root for repeatable source, model and internal-link checks. Browser and deployment validation remain separate.
