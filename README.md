@@ -15,3 +15,6 @@ Seven additional bilingual preliminary engineering calculators: shaft von Mises 
 
 ## V8
 Eight reactive SVG schematics (cylinder, beam, shaft, NPSH, pipe, bearings, limit fits, material specimen) and sliders for the existing S–N curve. Numeric fields remain the canonical inputs; sliders synchronize through the existing V5–V7 calculation handlers. Cylinder direction is a visual-only toggle. 55 geometry, range and rendering checks executed; browser end-to-end testing still required. Existing modules and sitemap URLs retained.
+
+## V8.1 visual discovery hotfix
+Eight initial SVG drawings rendered directly in each lab HTML page, with client-side updates retained. Eight illustrated shortcuts on each homepage and a Diagrams navigation link. Versioned visual assets to reduce stale-cache problems. This is a targeted display fix, not the full stability audit remediation.
