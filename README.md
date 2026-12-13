@@ -30,3 +30,6 @@ Bilingual Engineering Academy: six original AI-assisted illustrated lessons, wor
 
 ## V10.1
 Removed graded quizzes and score tracking at the owner's request; replaced with six additional open engineering problems and worked solutions, twelve total per language. Existing illustrations, lessons and cases remain. Updated automated tests accordingly.
+
+## V10.2 — Professional portfolio focus
+Converted the previous Academy page into a personal engineering approach showcase. Removed all exercises, quizzes, grading and training framing. Retained six technical domains, diagrams, links to actual projects and demonstrators. Kept existing /academy/ URLs and sitemap to avoid breaking links. Updated regression tests. V11 design studio is not included in this revision.
