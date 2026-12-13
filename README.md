@@ -6,3 +6,6 @@ V4: bilingual glossary, responsive menu, versioned CSS and portrait framing.
 
 ## V5
 Seven bilingual educational calculators: reliability, OEE, axial stress, simply supported beam, S–N interpolation, hydraulic power and SMED. Explicit units, validation of input ranges and model assumptions; calculations run locally in the browser. Both sitemaps contain 32 URLs. Google verification file preserved.
+
+## V6
+Four additional bilingual simulations on the existing lab URLs: log-log S–N curve, simply supported point-load shear/moment diagrams, exact piecewise lumped thermal heating/cooling, and editable educational FMEA with severity-occurrence matrix. 22 numerical and invalid-input checks executed before commit. No external requests or storage for simulation entries. Existing seven calculators and sitemaps unchanged.
