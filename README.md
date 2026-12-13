@@ -24,3 +24,6 @@ Corrected cylinder rod depiction, zero-flow pipe arrows, shaft SVG path syntax, 
 
 ## V9
 Bilingual virtual laboratory with five educational models, SVG animation (paused on load), synchronized controls and local CSV export of each V9 module's inputs and results. Added two sitemap URLs (34 total). 26 numerical and invalid-input checks executed on the V9 models; extended automated source and browser checks. Prior 18 modules retained.
+
+## V10
+Bilingual Engineering Academy: six original AI-assisted illustrated lessons, worked exercises, fictional industrial cases, eighteen questions with explanatory feedback and session progress. Links to existing projects and labs. No official course claim or private source reproduction. 36 sitemap URLs. Existing modules preserved. Added automated quiz and browser assertions.
